@@ -36,3 +36,9 @@
     transform: rotate(360deg);
   }
 }
+
+
+/* App.css or index.css */
+.slick-dots li button:before {
+  color: white !important;  /* Change to your desired color */
+}
